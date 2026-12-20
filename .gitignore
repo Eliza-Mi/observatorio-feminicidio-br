@@ -1,0 +1,22 @@
+# Dados: nunca versionar, o pipeline recria tudo
+data/*/*
+!data/*/.gitkeep
+
+# Banco de dados local
+*.duckdb
+*.duckdb.wal
+
+# Python
+__pycache__/
+*.pyc
+
+# Ambientes virtuais
+venv/
+env/
+.venv/
+
+# Segredos
+.env
+
+# Jupyter
+.ipynb_checkpoints/
